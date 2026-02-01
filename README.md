@@ -390,6 +390,6 @@ Azuna is a content aggregator and does not host any anime or manga content. All 
 ---
 
 <div align="center">
-  <p>Made with ❤️ by the Azuna Team</p>
+  <p>Made with ❤️ by the Meigetsu™ Team</p>
   <p>⭐ Star this repo if you find it helpful!</p>
 </div>
