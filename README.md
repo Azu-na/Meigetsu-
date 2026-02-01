@@ -385,7 +385,7 @@ _Coming soon_
 
 ## ⚠️ Disclaimer
 
-Azuna is a content aggregator and does not host any anime or manga content. All content is sourced from third-party extensions. Users are responsible for complying with their local laws regarding content consumption.
+Meigetsu is a content aggregator and does not host any anime or manga content. All content is sourced from third-party extensions. Users are responsible for complying with their local laws regarding content consumption.
 
 ---
 
